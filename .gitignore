@@ -1,0 +1,12 @@
+# Build inputs (Fujifilm / Fujimod files -- never commit these)
+input/
+*.bin
+*.dat
+*.DAT
+*.zip
+
+# Build outputs
+out/
+__pycache__/
+*.o
+*.elf
